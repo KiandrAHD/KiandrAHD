@@ -1,170 +1,86 @@
-<!-- ─────────────────────────── HEADER ─────────────────────────── -->
-
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=240&text=Kiandra%20Gagah%20Satria%20Utama&fontSize=42&fontAlignY=38&color=gradient&customColorList=6,11,20&fontColor=ffffff&animation=fadeIn&desc=Full-Stack%20Developer%20%7C%20AI%20%26%20Computer%20Vision%20Explorer&descAlignY=58&descSize=18" width="100%" alt="Profile banner" />
 
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2600&pause=700&color=8B80F9&center=true&vCenter=true&random=false&width=720&lines=Building+useful+digital+experiences.;Exploring+AI%2C+ML%2C+and+Computer+Vision.;Turning+ideas+into+real+projects.;Always+learning.+Always+building." alt="Typing introduction" />
-  </a>
+# 👋 Hi, I'm Kiandra
 
-  <p>
-    <a href="https://github.com/KiandrAHD"><img src="https://komarev.com/ghpvc/?username=KiandrAHD&style=for-the-badge&color=8B80F9&label=PROFILE+VIEWS" alt="Profile views" /></a>
-    <a href="https://github.com/KiandrAHD?tab=followers"><img src="https://img.shields.io/github/followers/KiandrAHD?style=for-the-badge&color=8B80F9&label=FOLLOWERS&logo=github" alt="GitHub followers" /></a>
-    <a href="https://github.com/KiandrAHD?tab=repositories"><img src="https://img.shields.io/badge/FOCUS-AI%20%26%20FULL-STACK-8B80F9?style=for-the-badge&logo=databricks&logoColor=white" alt="Current focus" /></a>
-  </p>
+### Full-Stack Developer · AI & Computer Vision Explorer · Software Engineering Student
+
+**Building useful digital experiences, learning by doing, and improving with every project.**
+
+[![Profile views](https://komarev.com/ghpvc/?username=KiandrAHD&style=for-the-badge&color=8B80F9&label=PROFILE+VIEWS)](https://github.com/KiandrAHD)
+[![Followers](https://img.shields.io/github/followers/KiandrAHD?style=for-the-badge&color=8B80F9&label=FOLLOWERS&logo=github)](https://github.com/KiandrAHD?tab=followers)
+[![Focus](https://img.shields.io/badge/FOCUS-AI%20%26%20FULL--STACK-8B80F9?style=for-the-badge&logo=databricks&logoColor=white)](https://github.com/KiandrAHD?tab=repositories)
+
+📍 Purwokerto, Indonesia&nbsp; · &nbsp;🎓 SMK Telkom Purwokerto&nbsp; · &nbsp;🤝 Open to collaboration
+
 </div>
 
-<!-- ─────────────────────────── ABOUT ─────────────────────────── -->
+---
 
-## <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28" /> About Me
+## 🧑‍💻 About Me
 
-```yaml
-name: Kiandra Gagah Satria Utama
-location: Purwokerto, Indonesia
-education: SMK Telkom Purwokerto
-roles:
-  - Full-Stack Developer
-  - AI & Computer Vision Explorer
-  - Software Engineering Student
-current_learning:
-  - Machine Learning
-  - Large Language Models
-  - Computer Vision
-  - Backend Architecture
-  - UI/UX Design
-mindset: Learn continuously. Build thoughtfully. Improve relentlessly.
-```
-
-I enjoy turning ideas into **practical, accessible, and enjoyable software**. My workflow combines modern interfaces, reliable systems, experimentation, and continuous improvement.
+I'm **Kiandra**, a software engineering student who enjoys turning ideas into practical and friendly software. I'm currently learning through hands-on projects in web development, AI, computer vision, and UI/UX.
 
 - 🔭 Building web applications and practical AI projects
-- 🧠 Exploring machine learning, RAG, LLM applications, and computer vision
-- 🎨 Learning to combine clean code with thoughtful UI/UX
-- 🤝 Open to student projects, open source, hackathons, and collaboration
+- 🧠 Exploring machine learning, LLM applications, and computer vision
+- 🎨 Interested in clean code and thoughtful user experiences
+- 🤝 Open to student projects, open source, and hackathons
 
-<!-- ─────────────────────────── TECH STACK ─────────────────────────── -->
+> **Learn continuously. Build thoughtfully. Improve relentlessly.**
 
-## 🧰 Technology Stack
+## 🧰 Tech Stack
 
-<div align="center">
+**Languages**  
+![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white) ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
 
-### Languages
-
-<img src="https://skillicons.dev/icons?i=html,css,js,python,dart,php&theme=dark" alt="Programming languages" />
-
-### Frameworks & Platforms
-
-<img src="https://skillicons.dev/icons?i=react,laravel,tailwind,flutter,nodejs,vite&theme=dark" alt="Frameworks and platforms" />
-
-### Tools & Environment
-
-<img src="https://skillicons.dev/icons?i=vscode,git,github,figma,postman,linux&theme=dark" alt="Developer tools" />
-
-</div>
-
-<!-- ─────────────────────────── FEATURED WORK ─────────────────────────── -->
+**Frameworks & tools**  
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
 
 ## 🚀 Featured Projects
 
 <details open>
-  <summary><b>Teman-Tugas-AI</b></summary>
-  <br/>
-  An AI-powered learning companion that helps students understand study materials and complete assignments step by step.
-  <br/><br/>
-  <a href="https://github.com/KiandrAHD/Teman-Tugas-AI"><img src="https://img.shields.io/badge/View_Project-6C63FF?style=for-the-badge&logo=github&logoColor=white" /></a>
-  <img src="https://img.shields.io/badge/AI-Application-8B80F9?style=flat-square" />
-  <img src="https://img.shields.io/badge/Education-Platform-8B80F9?style=flat-square" />
+  <summary><b>Teman-Tugas-AI</b> — AI study companion</summary>
+  <br />An assistant that helps students understand study materials and work through assignments step by step.
+  <br /><br /><a href="https://github.com/KiandrAHD/Teman-Tugas-AI">📂 View repository →</a>
 </details>
 
 <details>
-  <summary><b>AI Image Classifier Website</b></summary>
-  <br/>
-  A TensorFlow.js image classifier that identifies smartphone types through uploaded images or webcam input.
-  <br/><br/>
-  <a href="https://github.com/KiandrAHD/AI-Image-Classifier-Website"><img src="https://img.shields.io/badge/View_Project-6C63FF?style=for-the-badge&logo=github&logoColor=white" /></a>
-  <img src="https://img.shields.io/badge/TensorFlow.js-Image_AI-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" />
-  <img src="https://img.shields.io/badge/Webcam-Enabled-8B80F9?style=flat-square" />
+  <summary><b>AI Image Classifier Website</b> — image classification in the browser</summary>
+  <br />A TensorFlow.js website that identifies smartphone types from an uploaded image or webcam.
+  <br /><br /><a href="https://github.com/KiandrAHD/AI-Image-Classifier-Website">📂 View repository →</a>
 </details>
 
 <details>
-  <summary><b>Head Tracking Mouse Control</b></summary>
-  <br/>
-  A computer-vision experiment that translates head movement into mouse interaction.
-  <br/><br/>
-  <a href="https://github.com/KiandrAHD/Head-Tracking-Mouse-Control"><img src="https://img.shields.io/badge/View_Project-6C63FF?style=for-the-badge&logo=github&logoColor=white" /></a>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" />
-  <img src="https://img.shields.io/badge/MediaPipe-0097A7?style=flat-square" />
+  <summary><b>Head Tracking Mouse Control</b> — computer vision experiment</summary>
+  <br />An experiment using head movement and camera input to control mouse interaction.
+  <br /><br /><a href="https://github.com/KiandrAHD/Head-Tracking-Mouse-Control">📂 View repository →</a>
 </details>
 
 <details>
-  <summary><b>Hand Mouse Volume Control</b></summary>
-  <br/>
-  A gesture-controlled utility that uses hand tracking to adjust system volume.
-  <br/><br/>
-  <a href="https://github.com/KiandrAHD/Hand-Mouse-Volume-Control"><img src="https://img.shields.io/badge/View_Project-6C63FF?style=for-the-badge&logo=github&logoColor=white" /></a>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Computer_Vision-5C3EE8?style=flat-square" />
+  <summary><b>Hand Mouse Volume Control</b> — gesture-controlled utility</summary>
+  <br />A computer-vision experiment using hand gestures to control system volume.
+  <br /><br /><a href="https://github.com/KiandrAHD/Hand-Mouse-Volume-Control">📂 View repository →</a>
 </details>
 
 <div align="center">
-  <br/>
-  <a href="https://github.com/KiandrAHD?tab=repositories"><img src="https://img.shields.io/badge/Explore_All_Repositories-111827?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories" /></a>
+
+[![Explore repositories](https://img.shields.io/badge/EXPLORE-ALL%20REPOSITORIES-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/KiandrAHD?tab=repositories)
+
 </div>
 
-<!-- ─────────────────────────── STATS ─────────────────────────── -->
+## 📈 GitHub Activity
 
-## 📊 GitHub Analytics
+To avoid broken third-party statistic cards, use GitHub's own live activity and contribution pages:
 
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=KiandrAHD&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=8b80f9&icon_color=8b80f9&text_color=c9d1d9&ring_color=8b80f9" />
-    <img height="165" src="https://github-readme-stats.vercel.app/api?username=KiandrAHD&show_icons=true&include_all_commits=true&count_private=true&hide_border=true" alt="GitHub statistics" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=KiandrAHD&layout=compact&langs_count=8&hide_border=true&bg_color=0d1117&title_color=8b80f9&text_color=c9d1d9" />
-    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KiandrAHD&layout=compact&langs_count=8&hide_border=true" alt="Top languages" />
-  </picture>
-</div>
-
-<div align="center">
-  <img width="94%" src="https://streak-stats.demolab.com?user=KiandrAHD&hide_border=true&background=0d1117&ring=8b80f9&fire=a78bfa&currStreakLabel=8b80f9&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e" alt="GitHub streak" />
-</div>
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=KiandrAHD&bg_color=0d1117&color=8b80f9&line=8b80f9&point=c9d1d9&area=true&hide_border=true" />
-    <img width="94%" src="https://github-readme-activity-graph.vercel.app/graph?username=KiandrAHD&hide_border=true&area=true" alt="Contribution graph" />
-  </picture>
-</div>
-
-<!-- ─────────────────────────── SNAKE ─────────────────────────── -->
-
-## 🐍 Contribution Snake
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/KiandrAHD/KiandrAHD/output/github-contribution-grid-snake-dark.svg" />
-    <img alt="Animated GitHub contribution snake" src="https://raw.githubusercontent.com/KiandrAHD/KiandrAHD/output/github-contribution-grid-snake.svg" />
-  </picture>
-</div>
-
-> The snake animation requires a GitHub Action workflow in this repository. Until its `output` branch is generated, this section will remain a placeholder.
-
-<!-- ─────────────────────────── CONNECT ─────────────────────────── -->
+[**View my contribution activity →**](https://github.com/KiandrAHD?tab=overview#con уtributions) · [**Explore my repositories →**](https://github.com/KiandrAHD?tab=repositories)
 
 ## 📬 Let's Connect
 
 <div align="center">
 
-<a href="mailto:kiandragagahsatriautama@gmail.com"><img src="https://img.shields.io/badge/Email-Contact_Me-8B80F9?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-<a href="https://www.instagram.com/kian_drahd/"><img src="https://img.shields.io/badge/Instagram-Follow-8B80F9?style=for-the-badge&logo=instagram&logoColor=white" /></a>
-<a href="https://github.com/KiandrAHD"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+[![Email](https://img.shields.io/badge/EMAIL-SAY%20HELLO-8B80F9?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kiandragagahsatriautama@gmail.com)
+[![Instagram](https://img.shields.io/badge/INSTAGRAM-FOLLOW-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/kian_drahd/)
+[![GitHub](https://img.shields.io/badge/GITHUB-FOLLOW-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/KiandrAHD)
 
-<br/><br/>
-
-### ⭐ If you find something useful here, consider starring a repository.
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=gradient&customColorList=6,11,20" width="100%" alt="Footer banner" />
+**Thanks for stopping by — keep learning, building, and experimenting!**
 
 </div>
