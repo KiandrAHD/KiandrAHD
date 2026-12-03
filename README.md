@@ -1,364 +1,85 @@
 <div align="center">
 
-# Kiandra Gagah Satria Utama
+# Hi, I'm Kiandra 👋
 
-### Full Stack Developer | AI Engineer | Software Engineer
+### Full-Stack Developer · AI & Computer Vision Explorer · Software Engineering Student
 
-**Building useful software, exploring intelligent systems, and turning ideas into real-world products.**
+**I turn ideas into useful digital experiences—one project, experiment, and improvement at a time.**
 
-<img src="https://komarev.com/ghpvc/?username=KiandrAHD&style=for-the-badge&color=007BFF&label=PROFILE+VIEWS" alt="Profile Views">
+[![Profile views](https://komarev.com/ghpvc/?username=KiandrAHD&style=flat&color=6C63FF&label=PROFILE+VIEWS)](https://github.com/KiandrAHD)
+[![GitHub followers](https://img.shields.io/github/followers/KiandrAHD?style=flat&color=6C63FF&label=FOLLOWERS)](https://github.com/KiandrAHD?tab=followers)
 
-<br>
-
-<img src="https://img.shields.io/badge/Purwokerto-Indonesia-0D1117?style=for-the-badge&logo=googlemaps&logoColor=58A6FF" alt="Purwokerto">
-<img src="https://img.shields.io/badge/Focus-AI%20Engineering-0D1117?style=for-the-badge&logo=openai&logoColor=58A6FF" alt="AI Engineering">
-<img src="https://img.shields.io/badge/Open%20To-Collaboration-0D1117?style=for-the-badge&logo=github&logoColor=58A6FF" alt="Open to Collaboration">
+📍 Purwokerto, Indonesia&nbsp;&nbsp;·&nbsp;&nbsp;💡 Learning by building&nbsp;&nbsp;·&nbsp;&nbsp;🤝 Open to collaboration
 
 </div>
 
 ---
 
-## About Me
+## About me
 
-Hi! I'm **Kiandra**, a Junior Full Stack Developer, aspiring AI Engineer, and Software Engineering student from **SMK Telkom Purwokerto, Indonesia**.
+I'm **Kiandra**, a software engineering student at **SMK Telkom Purwokerto**. I enjoy building web applications and exploring how AI can make software more helpful and accessible.
 
-I enjoy building applications that combine **good engineering, useful functionality, and thoughtful user experience**. My current journey is focused on strengthening my full-stack development skills while gradually moving deeper into **Artificial Intelligence, Computer Vision, LLM applications, and intelligent software systems**.
+I learn best by making things: shaping an idea, designing an experience, writing code, and refining it through testing. Right now, I'm growing my skills in **full-stack development, AI engineering, computer vision, and UI/UX**.
 
-I learn best by building real projects. I like taking an idea, turning it into a design, writing the code, debugging the problems, and continuously improving the result.
+> *Learn continuously. Build thoughtfully. Make things people can use.*
 
-I'm currently:
+## What I'm exploring
 
-- Building and experimenting with web applications.
-- Learning AI Engineering and Machine Learning.
-- Exploring Computer Vision and LLM applications.
-- Improving my backend, API, and database skills.
-- Improving UI/UX and product design.
-- Exploring Linux and cybersecurity.
-- Looking for interesting projects and opportunities to grow.
+| Area | Currently interested in |
+| --- | --- |
+| **Web development** | Responsive interfaces, APIs, backend development, and databases |
+| **AI & computer vision** | Machine learning, LLM applications, MediaPipe, and practical AI projects |
+| **Product & engineering** | UI/UX, clean code, maintainable software, and useful digital products |
 
-> **I believe the best way to learn technology is to build, experiment, break things, fix them, and keep improving.**
-
-**Still learning. Still building. Still improving.**
-
----
-
-## What I Do
-
-<table>
-<tr>
-<td width="50%">
-
-### Full Stack Development
-
-Building responsive web applications, CRUD systems, REST APIs, authentication flows, and database-driven applications.
-
-</td>
-<td width="50%">
-
-### AI Engineering
-
-Exploring Machine Learning, Computer Vision, LLM applications, RAG systems, and practical AI solutions.
-
-</td>
-</tr>
-<tr>
-<td width="50%">
-
-### Software Engineering
-
-Learning clean architecture, reusable components, API design, database systems, version control, and maintainable code.
-
-</td>
-<td width="50%">
-
-### UI/UX Design
-
-Designing clean, modern, and intuitive interfaces that turn ideas into useful digital experiences.
-
-</td>
-</tr>
-</table>
-
----
-
-## Tech Stack
-
-### Languages
+## Tech I work with
 
 <p>
-<img src="https://skillicons.dev/icons?i=html,css,js,python,dart,php" alt="Languages">
+  <img src="https://skillicons.dev/icons?i=html,css,js,python,dart,php" alt="HTML, CSS, JavaScript, Python, Dart, PHP" />
 </p>
-
-### Frameworks & Technologies
-
 <p>
-<img src="https://skillicons.dev/icons?i=react,laravel,tailwind,flutter,nodejs,vite" alt="Frameworks and Technologies">
+  <img src="https://skillicons.dev/icons?i=react,laravel,tailwind,flutter,nodejs,vite" alt="React, Laravel, Tailwind CSS, Flutter, Node.js, Vite" />
 </p>
-
-### Tools
-
 <p>
-<img src="https://skillicons.dev/icons?i=vscode,git,github,figma,postman,linux" alt="Tools">
+  <img src="https://skillicons.dev/icons?i=vscode,git,github,figma,postman,linux" alt="VS Code, Git, GitHub, Figma, Postman, Linux" />
 </p>
 
----
+## Selected projects
 
-## Currently Learning
+A few projects that reflect what I enjoy building:
 
-I'm continuously expanding my skills in areas that connect software engineering with intelligent systems.
+| Project | What it is |
+| --- | --- |
+| [**Teman-Tugas-AI**](https://github.com/KiandrAHD/Teman-Tugas-AI) | An AI learning companion that helps students understand material and work through assignments step by step. |
+| [**AI Image Classifier Website**](https://github.com/KiandrAHD/AI-Image-Classifier-Website) | A TensorFlow.js image classifier for identifying smartphone types from an image or webcam. |
+| [**Head Tracking Mouse Control**](https://github.com/KiandrAHD/Head-Tracking-Mouse-Control) | A computer-vision experiment using head movement to control the mouse. |
+| [**Hand Mouse Volume Control**](https://github.com/KiandrAHD/Hand-Mouse-Volume-Control) | An experiment in controlling system volume with hand gestures. |
+| [**Interactive Website**](https://github.com/KiandrAHD/-Website-Interaktif-dengan-Fitur-Interactive-Website-with-Features) | A collection of small interactive experiences, including a calculator, Caesar cipher, and Tic Tac Toe. |
 
-```text
-AI Engineering
-├── Machine Learning
-├── Computer Vision
-├── Large Language Models
-├── Retrieval-Augmented Generation
-└── AI Agents
+[**Explore all my repositories →**](https://github.com/KiandrAHD?tab=repositories)
 
-Software Engineering
-├── Full Stack Development
-├── REST API Development
-├── Backend Architecture
-├── Database Design
-└── Clean & Maintainable Code
-
-Other Areas
-├── UI/UX Design
-├── Linux
-└── Cybersecurity Fundamentals
-```
-
-> Every project is an opportunity to learn something I didn't know yesterday.
-
----
-
-## Featured Projects
-
-### AbsensiKu
-
-A web-based employee attendance management system designed to simplify attendance administration.
-
-**Highlights**
-- Employee management
-- Authentication
-- QR-based attendance
-- Attendance history
-- Leave and permission management
-- Admin dashboard
-- Reporting
-
-**Technology:** `JavaScript` `Firebase` `Firestore` `QR Code`
-
----
-
-### AsetKita
-
-A modern digital asset management application focused on organizing and managing digital assets through a clean and user-friendly interface.
-
-**Technology:** `Web Development` `UI/UX` `Frontend`
-
----
-
-### DudukYu
-
-A restaurant seat reservation web application designed to make restaurant seating reservations easier and more organized.
-
-**Technology:** `HTML` `CSS` `JavaScript` `Node.js` `MySQL`
-
----
-
-### Head Tracking Mouse Control
-
-A computer vision experiment that uses camera input and head movement to control mouse interaction.
-
-**Technology:** `Python` `OpenCV` `MediaPipe`
-
----
-
-### Hand Mouse Volume Control
-
-A computer vision experiment that uses hand gestures to control system volume.
-
-**Technology:** `Python` `OpenCV` `MediaPipe`
-
----
-
-### AdaptoChess
-
-A programming project exploring chess gameplay, logic, and adaptive game concepts.
-
-**Technology:** `Python`
-
----
-
-## Things I Like Building
-
-I enjoy working on projects that combine software, design, automation, and intelligent systems.
-
-- Web applications
-- AI-powered applications
-- Computer vision systems
-- Automation tools
-- Developer tools
-- Productivity applications
-- Educational technology
-- Experimental projects
-- UI/UX-focused products
-
-> **I don't just want to write code. I want to build things that people can actually use.**
-
----
-
-## How I Build
-
-```text
-          IDEA
-            │
-            ▼
-         DESIGN
-            │
-            ▼
-       DEVELOPMENT
-            │
-            ▼
-         TESTING
-            │
-            ▼
-        DEBUGGING
-            │
-            ▼
-       IMPROVEMENT
-            │
-            ▼
-        DEPLOYMENT
-```
-
-My approach is simple: understand the problem, design a solution, build it, test it, learn from mistakes, and improve the result.
-
-I believe good software is not only about making something work. It is also about making it understandable, maintainable, useful, and enjoyable to use.
-
----
-
-# GitHub Stats
+## GitHub at a glance
 
 <div align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=KiandrAHD&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&icon_color=58A6FF" alt="Kiandra's GitHub Stats">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KiandrAHD&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9" alt="Top Languages">
-
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=KiandrAHD&show_icons=true&hide_border=true&bg_color=0d1117&title_color=8b80f9&icon_color=8b80f9&text_color=c9d1d9" alt="Kiandra's GitHub statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KiandrAHD&layout=compact&hide_border=true&bg_color=0d1117&title_color=8b80f9&text_color=c9d1d9" alt="Most used programming languages" />
 </div>
 
-<br>
-
 <div align="center">
-
-<img width="80%" src="https://streak-stats.demolab.com?user=KiandrAHD&theme=github-dark-blue&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF" alt="GitHub Streak">
-
+  <img width="90%" src="https://github-readme-streak-stats.demolab.com?user=KiandrAHD&hide_border=true&background=0d1117&ring=8b80f9&fire=8b80f9&currStreakLabel=8b80f9&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e" alt="GitHub contribution streak" />
 </div>
 
----
+## Let's build something together
 
-## Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=KiandrAHD&bg_color=0D1117&color=58A6FF&line=58A6FF&point=FFFFFF&area=true&hide_border=true" width="95%" alt="Contribution Activity Graph">
-
-</div>
-
----
-
-## GitHub Achievements
+I'm happy to connect with people who enjoy learning, sharing ideas, and making useful things. I'm especially interested in **student projects, open source, web development, AI, computer vision, and hackathons**.
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=KiandrAHD&theme=darkhub&no-frame=true&no-bg=true&margin-w=8&row=1" width="95%" alt="GitHub Trophies">
+[![Email](https://img.shields.io/badge/Email-Say%20hello-6C63FF?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kiandragagahsatriautama@gmail.com)
+[![Instagram](https://img.shields.io/badge/Instagram-Follow%20along-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/kian_drahd/)
+[![GitHub](https://img.shields.io/badge/GitHub-Explore%20my%20work-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/KiandrAHD)
 
-</div>
+**Thanks for stopping by — keep learning, building, and experimenting.**
 
----
-
-## My Goals
-
-### Short Term
-
-- Become stronger in Full Stack Development
-- Build more production-ready applications
-- Improve backend and REST API development
-- Improve database architecture
-- Build more practical AI projects
-- Improve UI/UX and product design skills
-
-### Long Term
-
-- Become a professional AI Engineer
-- Build intelligent software products
-- Combine software engineering with Artificial Intelligence
-- Develop scalable and useful applications
-- Explore cybersecurity more deeply
-- Contribute to meaningful technology projects
-- Work with talented developers and engineers
-
-> **Build skills today that create opportunities tomorrow.**
-
----
-
-## Open to Collaboration
-
-I'm always interested in meeting people who enjoy building things.
-
-I'm open to:
-
-- Student projects
-- Open-source projects
-- Web development projects
-- AI and Machine Learning projects
-- UI/UX projects
-- Hackathons
-- Team projects
-- Technical discussions
-- Learning together
-- Freelance opportunities
-
-If you have an interesting idea, feel free to reach out.
-
-**I'm ready to learn, contribute, help, and build something together.**
-
----
-
-## Let's Connect
-
-<div align="center">
-
-<a href="mailto:kiandragagahsatriautama@gmail.com">
-<img src="https://img.shields.io/badge/Email-kiandragagahsatriautama%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
-</a>
-
-<br><br>
-
-<a href="https://www.instagram.com/kian_drahd/">
-<img src="https://img.shields.io/badge/Instagram-@kian__drahd-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram">
-</a>
-
-<a href="https://github.com/KiandrAHD">
-<img src="https://img.shields.io/badge/GitHub-KiandrAHD-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
-</a>
-
-</div>
-
----
-
-<div align="center">
-
-### Thanks for stopping by.
-
-Feel free to explore my repositories, check out my projects, or reach out if you'd like to collaborate.
-"Enjoyyy"
-**Learn. Build. Experiment. Improve.**
-
-<br>
-
-<sub>Built with curiosity from Purwokerto, Indonesia.</sub>
+<sub>Made with curiosity in Purwokerto, Indonesia.</sub>
 
 </div>
