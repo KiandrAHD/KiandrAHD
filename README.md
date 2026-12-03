@@ -1,125 +1,133 @@
+<!-- ═══════════════════════════════════════════════════════════════════════ -->
+<!--                         PROFILE HEADER                                -->
+<!-- ═══════════════════════════════════════════════════════════════════════ -->
+
 <div align="center">
 
-# 👋 Halo, aku Kiandra!
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&text=Kiandra%20Gagah%20Satria%20Utama&fontSize=38&fontAlignY=38&color=gradient&customColorList=6,11,20&animation=fadeIn&desc=Full-Stack%20Developer%20%7C%20AI%20%26%20Computer%20Vision%20Explorer&descAlignY=60&descSize=16" width="100%" alt="Colorful profile banner" />
 
-### 💻 Full-Stack Developer · 🤖 AI & Computer Vision Explorer · 🎓 Software Engineering Student
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=800&color=8B80F9&center=true&vCenter=true&width=720&lines=Hey%2C+I'm+Kiandra+%F0%9F%91%8B;I+build+useful+digital+experiences;Exploring+AI+%26+Computer+Vision;Learning+by+building%2C+every+day" alt="Animated typing introduction" />
+</a>
 
-**Merancang ide, membangun produk, dan terus berkembang lewat setiap baris kode.**
+<p>
+  <a href="https://github.com/KiandrAHD"><img src="https://komarev.com/ghpvc/?username=KiandrAHD&style=for-the-badge&color=8B80F9&label=PROFILE+VIEWS" alt="Profile views" /></a>
+  <a href="https://github.com/KiandrAHD?tab=followers"><img src="https://img.shields.io/github/followers/KiandrAHD?style=for-the-badge&logo=github&label=FOLLOWERS&color=blue" alt="GitHub followers" /></a>
+  <a href="https://github.com/KiandrAHD?tab=repositories"><img src="https://img.shields.io/badge/Explore-My%20Projects-181717?style=for-the-badge&logo=github" alt="Explore projects" /></a>
+</p>
 
-[![Profile views](https://komarev.com/ghpvc/?username=KiandrAHD&style=for-the-badge&color=7C3AED&label=PROFILE+VISITS)](https://github.com/KiandrAHD)
-[![Followers](https://img.shields.io/github/followers/KiandrAHD?style=for-the-badge&color=2563EB&label=FOLLOW&logo=github)](https://github.com/KiandrAHD?tab=followers)
-[![Repos](https://img.shields.io/badge/Explore-My%20Projects-111827?style=for-the-badge&logo=github)](https://github.com/KiandrAHD?tab=repositories)
-
-📍 **Purwokerto, Indonesia** &nbsp;·&nbsp; 🎓 **SMK Telkom Purwokerto** &nbsp;·&nbsp; 🤝 **Terbuka untuk kolaborasi**
+📍 **Purwokerto, Indonesia** &nbsp;·&nbsp; 🎓 **Software Engineering Student** &nbsp;·&nbsp; 🤝 **Open to collaboration**
 
 </div>
 
 ---
 
-## 🧭 Jelajahi profilku
+## 🧭 Quick navigation
 
-[🙋 Tentang aku](#-tentang-aku) &nbsp;•&nbsp; [🧰 Tech stack](#-tech-stack) &nbsp;•&nbsp; [🚀 Proyek](#-proyek-pilihan) &nbsp;•&nbsp; [📬 Kontak](#-ayo-terhubung)
+[About](#-about-me)　·　[Tech stack](#-tech-stack)　·　[Projects](#-featured-projects)　·　[Stats](#-github-dashboard)　·　[Connect](#-lets-connect)
 
-## 🙋 Tentang aku
+## 🙋 About me
 
-Hai! Aku **Kiandra**, pelajar rekayasa perangkat lunak yang suka mengubah ide menjadi aplikasi yang berguna dan nyaman dipakai. Aku belajar paling banyak dengan membangun proyek nyata—mulai dari merancang tampilan, menulis kode, sampai menguji dan memperbaikinya.
-
-```text
-╭──────────────────────────────────────────────────────────╮
-│  CURRENT QUEST                                           │
-│  ▸ Build useful web apps                                 │
-│  ▸ Explore AI, machine learning & computer vision        │
-│  ▸ Level up backend, APIs, databases & UI/UX             │
-│  ▸ Keep experimenting, learning and shipping             │
-╰──────────────────────────────────────────────────────────╯
-```
+Hi! I'm **Kiandra**, a software engineering student at **SMK Telkom Purwokerto**. I enjoy turning ideas into practical, polished digital experiences—from the first sketch to the final working feature.
 
 <details>
-<summary>✨ Sedikit lebih banyak tentang perjalananku</summary>
+<summary><b>✨ More about my journey</b></summary>
 <br />
 
-- 🔭 Sedang mengembangkan aplikasi web dan proyek AI yang praktis
-- 🧠 Mendalami machine learning, LLM, dan computer vision
-- 🎨 Suka memadukan kode yang rapi dengan pengalaman pengguna yang menarik
-- 🌱 Percaya bahwa setiap proyek adalah kesempatan untuk belajar hal baru
-- 🤝 Tertarik dengan proyek pelajar, open source, dan hackathon
+- 🔭 Building web applications and exploring practical AI projects
+- 🧠 Learning machine learning, LLM applications, and computer vision
+- 🎨 Interested in UI/UX, clean code, and thoughtful product design
+- 🌱 I learn best by experimenting, shipping, and improving real projects
+- 🤝 Open to student projects, open source, and hackathons
 
 </details>
 
-> **Belajar terus. Bangun dengan niat. Jadikan sesuatu bermanfaat.**
+> *Learn continuously. Build thoughtfully. Make things people can use.*
 
 ## 🧰 Tech stack
 
-**Bahasa**  
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white) ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-
-**Framework & tools**  
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB) ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-
-## 🚀 Proyek pilihan
-
-> Klik judul untuk membuka detailnya — pilih yang menarik buatmu!
-
-<details open>
-<summary>📚 <b>Teman-Tugas-AI</b> — teman belajar berbasis AI</summary>
-<br />Asisten belajar untuk membantu siswa memahami materi dan mengerjakan tugas langkah demi langkah.
-<br /><br />🔗 <a href="https://github.com/KiandrAHD/Teman-Tugas-AI">Lihat repository</a>
-</details>
-
-<details>
-<summary>📱 <b>AI Image Classifier Website</b> — klasifikasi gambar di browser</summary>
-<br />Website berbasis TensorFlow.js untuk mengenali tipe smartphone melalui gambar atau webcam.
-<br /><br />🔗 <a href="https://github.com/KiandrAHD/AI-Image-Classifier-Website">Lihat repository</a>
-</details>
-
-<details>
-<summary>🧠 <b>Head Tracking Mouse Control</b> — eksperimen computer vision</summary>
-<br />Eksperimen mengendalikan mouse menggunakan gerakan kepala dan input kamera.
-<br /><br />🔗 <a href="https://github.com/KiandrAHD/Head-Tracking-Mouse-Control">Lihat repository</a>
-</details>
-
-<details>
-<summary>🖐️ <b>Hand Mouse Volume Control</b> — kontrol volume dengan gesture</summary>
-<br />Eksperimen computer vision untuk mengatur volume sistem menggunakan gerakan tangan.
-<br /><br />🔗 <a href="https://github.com/KiandrAHD/Hand-Mouse-Volume-Control">Lihat repository</a>
-</details>
-
-<details>
-<summary>🎮 <b>Interactive Website</b> — kumpulan mini tools dan permainan</summary>
-<br />Website interaktif dengan kalkulator, Caesar cipher, Tic Tac Toe, dark/light mode, dan pilihan bahasa.
-<br /><br />🔗 <a href="https://github.com/KiandrAHD/-Website-Interaktif-dengan-Fitur-Interactive-Website-with-Features">Lihat repository</a>
-</details>
-
 <div align="center">
 
-[![Semua repository](https://img.shields.io/badge/🗂️%20LIHAT-SEMUA%20PROJECT-7C3AED?style=for-the-badge)](https://github.com/KiandrAHD?tab=repositories)
+**Languages**  
+<img src="https://skillicons.dev/icons?i=html,css,js,python,dart,php&theme=dark" alt="HTML, CSS, JavaScript, Python, Dart, PHP" />
+
+**Frameworks & technologies**  
+<img src="https://skillicons.dev/icons?i=react,laravel,tailwind,flutter,nodejs,vite&theme=dark" alt="React, Laravel, Tailwind CSS, Flutter, Node.js, Vite" />
+
+**Tools**  
+<img src="https://skillicons.dev/icons?i=vscode,git,github,figma,postman,linux&theme=dark" alt="VS Code, Git, GitHub, Figma, Postman, Linux" />
 
 </div>
 
-## 🎯 Cara aku membangun
+## 🚀 Featured projects
 
-| 💭 Ide | 🎨 Rancang | 🛠️ Bangun | 🧪 Uji | ✨ Tingkatkan |
-|:---:|:---:|:---:|:---:|:---:|
-| Pahami masalah | Rencanakan pengalaman | Tulis kode | Cari dan perbaiki bug | Ulangi sampai lebih baik |
+A few things I've been building and exploring. Click a card to visit its repository.
 
-## 📊 GitHub & aktivitas
+<div align="center">
+  <a href="https://github.com/KiandrAHD/Teman-Tugas-AI"><img src="https://github-readme-stats.vercel.app/api/pin/?username=KiandrAHD&repo=Teman-Tugas-AI&theme=tokyonight&hide_border=true" alt="Teman-Tugas-AI repository card" /></a>
+  <a href="https://github.com/KiandrAHD/AI-Image-Classifier-Website"><img src="https://github-readme-stats.vercel.app/api/pin/?username=KiandrAHD&repo=AI-Image-Classifier-Website&theme=tokyonight&hide_border=true" alt="AI Image Classifier repository card" /></a>
+  <a href="https://github.com/KiandrAHD/Head-Tracking-Mouse-Control"><img src="https://github-readme-stats.vercel.app/api/pin/?username=KiandrAHD&repo=Head-Tracking-Mouse-Control&theme=tokyonight&hide_border=true" alt="Head Tracking Mouse Control repository card" /></a>
+  <a href="https://github.com/KiandrAHD/Hand-Mouse-Volume-Control"><img src="https://github-readme-stats.vercel.app/api/pin/?username=KiandrAHD&repo=Hand-Mouse-Volume-Control&theme=tokyonight&hide_border=true" alt="Hand Mouse Volume Control repository card" /></a>
+</div>
 
-Statistik GitHub bisa berubah dan layanan kartu statistik eksternal kadang tidak tersedia, jadi tautan di bawah membuka data langsung dari GitHub:
+<details>
+<summary><b>🎮 More projects</b></summary>
+<br />
 
-[📈 **Aktivitas kontribusi**](https://github.com/KiandrAHD?tab=overview) &nbsp;·&nbsp; [🗃️ **Semua repository**](https://github.com/KiandrAHD?tab=repositories) &nbsp;·&nbsp; [👥 **Followers**](https://github.com/KiandrAHD?tab=followers)
+- [Interactive Website](https://github.com/KiandrAHD/-Website-Interaktif-dengan-Fitur-Interactive-Website-with-Features) — a calculator, Caesar cipher, Tic Tac Toe, and more.
+- [Explore all repositories →](https://github.com/KiandrAHD?tab=repositories)
 
-## 📬 Ayo terhubung!
+</details>
 
-Punya ide menarik, proyek seru, atau ingin ngobrol soal teknologi? Yuk, saling sapa 👋
+## 📊 GitHub dashboard
+
+<div align="center">
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=KiandrAHD&show_icons=true&include_all_commits=true&count_private=true&rank_icon=github&theme=tokyonight&hide_border=true" alt="GitHub stats" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KiandrAHD&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Most-used languages" />
+</div>
+
+<div align="center">
+  <img width="82%" src="https://streak-stats.demolab.com?user=KiandrAHD&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+</div>
+
+<div align="center">
+  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=KiandrAHD&theme=tokyo-night&hide_border=true&area=true" alt="GitHub contribution activity graph" />
+</div>
+
+## 🐍 Contribution snake
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/KiandrAHD/KiandrAHD/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/KiandrAHD/KiandrAHD/output/github-contribution-grid-snake.svg" />
+    <img alt="Animated snake eating my GitHub contribution graph" src="https://raw.githubusercontent.com/KiandrAHD/KiandrAHD/output/github-contribution-grid-snake.svg" />
+  </picture>
+</div>
+
+*The snake is generated automatically by this repository's GitHub Actions workflow. The first animation appears after the workflow runs successfully.*
+
+## 🎯 How I build
 
 <div align="center">
 
-[![Email](https://img.shields.io/badge/EMAIL-KIRIM%20PESAN-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kiandragagahsatriautama@gmail.com)
-[![Instagram](https://img.shields.io/badge/INSTAGRAM-@KIAN__DRAHD-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/kian_drahd/)
-[![GitHub](https://img.shields.io/badge/GITHUB-IKUTI%20PERJALANANKU-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/KiandrAHD)
+💡 **IDEA**　→　🎨 **DESIGN**　→　🛠️ **BUILD**　→　🧪 **TEST**　→　✨ **IMPROVE**
 
-### ⭐ Suka salah satu project-ku? Jangan ragu kasih star!
+</div>
 
-**Terima kasih sudah mampir — sampai jumpa di project berikutnya!** 🚀
+## 📬 Let's connect
+
+Have an interesting idea, project, or just want to talk tech? Feel free to reach out!
+
+<div align="center">
+
+<a href="mailto:kiandragagahsatriautama@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Kiandra" /></a>
+<a href="https://www.instagram.com/kian_drahd/"><img src="https://img.shields.io/badge/Instagram-Follow%20along-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+<a href="https://github.com/KiandrAHD"><img src="https://img.shields.io/badge/GitHub-Explore%20my%20work-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" /></a>
+
+### ⭐ Enjoyed a project? A star is always appreciated!
+
+**Thanks for stopping by — keep learning, building, and experimenting.** 🚀
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=gradient&customColorList=6,11,20" width="100%" alt="Decorative footer" />
 
 </div>
