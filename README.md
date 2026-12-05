@@ -28,7 +28,7 @@
 
 ## 🙋 About me
 
-Hi! I'm **Kiandra**, a software engineering student at **SMK Telkom Purwokerto**. I enjoy turning ideas into practical, polished digital experiences—from the first sketch to the final working feature.
+Hi! I'm **Kiandra Gagah Satria Utama**, you can call me **Kiandra**, im software engineering student at **SMK Telkom Purwokerto**. I enjoy turning ideas into practical, polished digital experiences—from the first sketch to the final working feature.
 
 <details>
 <summary><b>✨ More about my journey</b></summary>
